@@ -1,0 +1,13 @@
+{
+  "name": "atavola",
+  "main": "_worker.js",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "vars": { "NOTION_DATABASE_ID": "e1f355d878cc4eb39e65b5f2c4e7c172" },
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
+}
